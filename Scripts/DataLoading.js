@@ -1079,6 +1079,7 @@ function LoadMonsterWeightings() {
     monsterWeightings.push({id: 350, name: 'Raswert', mapName: 'Jungle Grove', weight: 0.2});
     monsterWeightings.push({id: 350, name: 'Raswert', mapName: 'Sunpetal Meadow', weight: 0.12});
     monsterWeightings.push({id: 87, name: 'Armorse', mapName: 'Sunpetal Meadow', weight: 0.11});
+    monsterWeightings.push({id: 866, name: 'Aunleaf', mapName: 'Sunpetal Meadow', weight: 0.1});
     monsterWeightings.push({id: 25, name: 'Leafeto', mapName: 'Fernvine City', weight: 0.2});
     monsterWeightings.push({id: 25, name: 'Leafeto', mapName: 'Verdant Docks', weight: 0.2});
     monsterWeightings.push({id: 25, name: 'Leafeto', mapName: 'Verdant Farmlands 1A', weight: 0.2});
