@@ -1268,4 +1268,14 @@ function LoadMonsterWeightings() {
     monsterWeightings.push({id: 211, name: 'Zale', mapName: 'Oldpine Jailfield', weight: 0.08});
     monsterWeightings.push({id: 96,  name: 'Lycoot', mapName: 'Oldpine Jailfield', weight: 0.04});
     monsterWeightings.push({id: 302, name: 'Neebee', mapName: 'Oldpine Jailfield', weight: 0.003});
+
+    // Winter Event
+    
+    monsterWeightings.push({id: 826, name: 'Makiro',          mapName: 'Rave Ranch Winter', weight: 0.15});
+    monsterWeightings.push({id: 679, name: 'Flurse',          mapName: 'Rave Ranch Winter', weight: 0.04});
+    monsterWeightings.push({id: 19,  name: 'Surtle',          mapName: 'Rave Ranch Winter', weight: 0.25});
+    monsterWeightings.push({id: 383, name: 'Reerik',          mapName: 'Rave Ranch Winter', weight: 0.07});
+    monsterWeightings.push({id: 136, name: 'Stelou',          mapName: 'Rave Ranch Winter', weight: 0.02});
+    monsterWeightings.push({id: 56,  name: 'Kikid',           mapName: 'Rave Ranch Winter', weight: 0.001});
+    monsterWeightings.push({id: 466, name: 'Calvas (Winter)', mapName: 'Rave Ranch Winter', weight: 0.002});
 }
