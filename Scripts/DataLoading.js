@@ -1280,4 +1280,5 @@ function LoadMonsterWeightings() {
     monsterWeightings.push({id: 466, name: 'Calvas (Winter)', mapName: 'Rave Ranch Winter', weight: 0.002});
     monsterWeightings.push({id: 304, name: 'Mantipri',        mapName: 'Rave Ranch Winter', weight: 0.002});
     monsterWeightings.push({id: 270, name: 'Embreena',        mapName: 'Rave Ranch Winter', weight: 0.002});
+    monsterWeightings.push({id: 425, name: 'Bushil(Blue)',    mapName: 'Rave Ranch Winter', weight: 0.0002});
 }
