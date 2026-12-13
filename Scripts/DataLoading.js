@@ -155,7 +155,6 @@ function LoadBreedingRules() {
     breedingRules.push({ ruleType: "match", father: "Leobanz", mother: "Niegg(White)", child: "Skwerl", confirmed: false });
     breedingRules.push({ ruleType: "match", father: "Dino", mother: "Dino", child: "Solreep", confirmed: false });
     breedingRules.push({ ruleType: "match", father: "Wotter", mother: "Prismpard", child: "Solrus", confirmed: true });
-    breedingRules.push({ ruleType: "match", father: "Espire", mother: "Sphinx", child: "Stafrin", confirmed: false });
     breedingRules.push({ ruleType: "match", father: "Dintorh", mother: "Saur", child: "Stelou", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Cuebear", mother: "Tumbeaver", child: "Tinderloin", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Swamproot", mother: "Roshill", child: "Toxat", confirmed: true });
