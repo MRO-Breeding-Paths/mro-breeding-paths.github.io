@@ -40,7 +40,7 @@ function LoadBreedingRules() {
     breedingRules.push({ ruleType: "type", father: "Steel/Basic", mother: "Basic/Air", child: "Ninstar", confirmed: true });
     breedingRules.push({ ruleType: "type", father: "Earth/Earth", mother: "Basic/Basic", child: "Odditea", confirmed: true });
     breedingRules.push({ ruleType: "type", father: "Water/Water", mother: "Water/Basic", child: "Pacetus", confirmed: true });
-    breedingRules.push({ ruleType: "type", father: "Air/Steel", mother: "Steel/Air", child: "Phenke", confirmed: false });
+    //breedingRules.push({ ruleType: "type", father: "Air/Steel", mother: "Steel/Air", child: "Phenke", confirmed: false });
     breedingRules.push({ ruleType: "type", father: "Frost/Basic", mother: "Air/Divine", child: "Rinbor", confirmed: true });
     breedingRules.push({ ruleType: "type", father: "Basic/Basic", mother: "Basic/Basic", child: "Roachies", confirmed: true });
     breedingRules.push({ ruleType: "type", father: "Water/Basic", mother: "Water/Basic", child: "Seefin", confirmed: true });
@@ -124,7 +124,7 @@ function LoadBreedingRules() {
     breedingRules.push({ ruleType: "match", father: "Psiantor", mother: "Triceros", child: "Malophant", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Pleasaster", mother: "Koiroyal", child: "Marlofin", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Laaewi", mother: "Niegg(Red)", child: "Melia", confirmed: true });
-    breedingRules.push({ ruleType: "match", father: "Vulfate", mother: "Niegg(White)", child: "Menemei", confirmed: false });
+    breedingRules.push({ ruleType: "match", father: "Vulfate", mother: "Niegg(White)", child: "Menemei", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Firlen", mother: "Molamola", child: "Molanger", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Minatros", mother: "Grizzick", child: "Moucroon", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Kroriare", mother: "Xelixion", child: "Naddural", confirmed: true });
@@ -152,7 +152,7 @@ function LoadBreedingRules() {
     breedingRules.push({ ruleType: "match", father: "Mitorch", mother: "Irise", child: "Sevris", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Sharklett", mother: "Sharmaul", child: "Sharkle", confirmed: true });
     //breedingRules.push({ ruleType: "match", father: "Comerrel", mother: "Birred", child: "Skuli", confirmed: false });
-    breedingRules.push({ ruleType: "match", father: "Leobanz", mother: "Niegg(White)", child: "Skwerl", confirmed: false });
+    breedingRules.push({ ruleType: "match", father: "Leobanz", mother: "Niegg(White)", child: "Skwerl", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Dino", mother: "Dino", child: "Solreep", confirmed: false });
     breedingRules.push({ ruleType: "match", father: "Wotter", mother: "Prismpard", child: "Solrus", confirmed: true });
     breedingRules.push({ ruleType: "match", father: "Dintorh", mother: "Saur", child: "Stelou", confirmed: true });
